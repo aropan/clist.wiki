@@ -5,7 +5,7 @@
 
 * Click "Delete user?" below page:
 
-<img src="https://user-images.githubusercontent.com/1968460/169722258-afceeea6-b0b5-4148-8174-476a3bec4a97.png" height="300">
+<img src="https://user-images.githubusercontent.com/1968460/169722258-afceeea6-b0b5-4148-8174-476a3bec4a97.png" height="200">
 
 * Enter your username to be deleted:
 
