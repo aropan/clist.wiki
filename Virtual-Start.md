@@ -25,4 +25,5 @@ https://github.com/aropan/clist/assets/1968460/bb5d7082-bb72-41bd-abea-033affc4a
 # Limitations
 
 * Only the latest submissions are saved, so in order not to reveal additional information, only successful submissions are shown;
+  * [Contest with submissions](https://clist.by/standings/?with_submissions) shows all submissions.
 * The standings are shown only for the top participants. Additional data will not be loaded. You can use filters if you need to view specific participants.
