@@ -20,8 +20,7 @@ Additionally, you can refine your notifications with options like:
 2. **Telegram Bot**:  
    Use the `/subscribe` command in the Telegram bot for a quicker setup, albeit with fewer customization features:
 
-[<img src="https://github.com/user-attachments/assets/4d3e71a4-004d-42c4-8161-ebdbf4bdc573" width="200" alt="create-tg-subscription">](https://github.com/user-attachments/assets/4d3e71a4-004d-42c4-8161-ebdbf4bdc573)
-
+[<img src="https://github.com/user-attachments/assets/aa681171-4d39-45a2-9c0f-65b0be7af1b7" width="200" alt="create-tg-subscription">](https://github.com/user-attachments/assets/aa681171-4d39-45a2-9c0f-65b0be7af1b7)
 
 ## Example of subscription to telegram
 
