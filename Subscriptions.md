@@ -25,3 +25,5 @@ Additionally, you can refine your notifications with options like:
 ## Example of subscription to telegram
 
 [<img src="https://github.com/user-attachments/assets/8cbe6f73-5fab-42c5-9996-3e2f5484f109" width="200" alt="tg-subscription">](https://github.com/user-attachments/assets/8cbe6f73-5fab-42c5-9996-3e2f5484f109)
+
+## [Discussion](https://github.com/aropan/clist/discussions/428)
