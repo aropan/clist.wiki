@@ -15,10 +15,14 @@ Additionally, you can refine your notifications with options like:
 1. **Web Interface**:  
    Visit [subscriptions](https://clist.by/settings/subscriptions/) to set up and manage your subscriptions. This interface provides comprehensive customization options:
 
-[<img src="https://github.com/user-attachments/assets/7faf4d42-d966-4b98-8184-006316785bbd" width="200" alt="subscriptions">](https://github.com/user-attachments/assets/7faf4d42-d966-4b98-8184-006316785bbd)
+[<img src="https://github.com/user-attachments/assets/7faf4d42-d966-4b98-8184-006316785bbd" width="200" alt="create-web-subscription">](https://github.com/user-attachments/assets/7faf4d42-d966-4b98-8184-006316785bbd)
 
 2. **Telegram Bot**:  
    Use the `/subscribe` command in the Telegram bot for a quicker setup, albeit with fewer customization features:
 
-[<img src="https://github.com/user-attachments/assets/4d3e71a4-004d-42c4-8161-ebdbf4bdc573" width="200" alt="subscriptions">](https://github.com/user-attachments/assets/4d3e71a4-004d-42c4-8161-ebdbf4bdc573)
+[<img src="https://github.com/user-attachments/assets/4d3e71a4-004d-42c4-8161-ebdbf4bdc573" width="200" alt="create-tg-subscription">](https://github.com/user-attachments/assets/4d3e71a4-004d-42c4-8161-ebdbf4bdc573)
 
+
+## Example of subscription to telegram
+
+[<img src="https://github.com/user-attachments/assets/8cbe6f73-5fab-42c5-9996-3e2f5484f109" width="200" alt="tg-subscription">](https://github.com/user-attachments/assets/8cbe6f73-5fab-42c5-9996-3e2f5484f109)
