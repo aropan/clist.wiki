@@ -1,5 +1,3 @@
-# Subscriptions
-
 **Subscriptions** enable you to receive live and post-contest results of participants. You can target specific individuals through various methods:
 
 - **Accounts**: Select individual accounts.
