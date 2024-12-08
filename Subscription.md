@@ -1,0 +1,26 @@
+# Subscriptions
+
+**Subscriptions** enable you to receive live and post-contest results of participants. You can target specific individuals through various methods:
+
+- **Accounts**: Select individual accounts.
+- **Coders**: Select individual users with linked accounts.
+- **Lists**: Monitor predefined groups of coders.
+- **Chats**: Integrate with chats to dynamically track participants.
+
+Additionally, you can refine your notifications with options like:
+
+- **Top N participants**: Only receive updates about the leading contenders.
+- **First accepted solutions**: Get notified when the first solution is accepted.
+
+## How to Create a Subscription
+
+1. **Web Interface**:  
+   Visit [subscriptions](https://clist.by/settings/subscriptions/) to set up and manage your subscriptions. This interface provides comprehensive customization options:
+
+[<img src="https://github.com/user-attachments/assets/7faf4d42-d966-4b98-8184-006316785bbd" width="200" alt="subscriptions">](https://github.com/user-attachments/assets/7faf4d42-d966-4b98-8184-006316785bbd)
+
+2. **Telegram Bot**:  
+   Use the `/subscribe` command in the Telegram bot for a quicker setup, albeit with fewer customization features:
+
+[<img src="https://github.com/user-attachments/assets/4d3e71a4-004d-42c4-8161-ebdbf4bdc573" width="200" alt="subscriptions">](https://github.com/user-attachments/assets/4d3e71a4-004d-42c4-8161-ebdbf4bdc573)
+
