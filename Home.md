@@ -1,1 +1,1 @@
-Welcome to the clist wiki!
+Welcome to the CLIST wiki!
