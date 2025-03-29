@@ -12,12 +12,12 @@ Additionally, you can refine your notifications with options like:
 
 ## How to Create a Subscription
 
-1. **Web Interface**:  
+### **Web Interface**:  
    Visit [subscriptions](https://clist.by/settings/subscriptions/) to set up and manage your subscriptions. This interface provides comprehensive customization options:
 
 [<img src="https://github.com/user-attachments/assets/7faf4d42-d966-4b98-8184-006316785bbd" width="400" alt="create-web-subscription">](https://github.com/user-attachments/assets/7faf4d42-d966-4b98-8184-006316785bbd)
 
-2. **Telegram Bot**:  
+### **Telegram Bot**:  
    Use the `/subscribe` command in the Telegram bot for a quicker setup, albeit with fewer customization features:
 
 [<img src="https://github.com/user-attachments/assets/aa681171-4d39-45a2-9c0f-65b0be7af1b7" width="600" alt="create-tg-subscription">](https://github.com/user-attachments/assets/aa681171-4d39-45a2-9c0f-65b0be7af1b7)
