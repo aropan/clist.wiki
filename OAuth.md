@@ -31,7 +31,7 @@ The [Authorization Code](https://django-oauth-toolkit.readthedocs.io/en/latest/g
 
 To use OAuth, you first need to register an application in the CLIST admin or via the DOT management endpoints (if enabled).
 
-1.  Go to `/o/applications/register/` (e.g., `https://clist.by/o/applications/register/`).
+1.  Go to [`/o/applications/register/`](https://clist.by/o/applications/register/).
 2.  Fill in the form:
     *   **Name**: Your application name.
     *   **Client type**: `Confidential` (for server-side apps) or `Public` (for mobile/SPA).
